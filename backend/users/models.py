@@ -14,8 +14,8 @@ class Usuarios(models.Model):
     data_criacao = models.DateTimeField(auto_now_add=True)
     localizacao = models.CharField(max_length=120)
 
-class Cliente(models.Model):
-    assinatura = models.CharField(max_length=50, default = 'gratuita')
-    
+# class Cliente(models.Model):
+#     assinatura = models.CharField(max_length=50, default = 'gratuita')
+
 
 
